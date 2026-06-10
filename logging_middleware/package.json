@@ -1,0 +1,8 @@
+{
+  "name": "logging_middleware",
+  "version": "1.0.0",
+  "description": "Reusable logging middleware that sends structured log entries to the evaluation test server",
+  "main": "src/index.js",
+  "keywords": ["logging", "middleware", "observability"],
+  "license": "ISC"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "vehicle_maintenance_scheduler",
+  "version": "1.0.0",
+  "description": "Vehicle maintenance scheduling microservice using 0/1 knapsack algorithm",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "logging_middleware": "file:../logging_middleware",
+    "dotenv": "^16.4.5"
+  }
+}
